@@ -139,7 +139,7 @@
                 rk.enabled = false;
             }
 
-            // Regions
+            // Regions.
             for (var i = 0; i < opts.regions.length; i++) {
                 var rn = opts.regions[i], bucket = rn + " Area";
                 var rg = addCopy(rn + " Fill", "LAF:region:" + rn);
